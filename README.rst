@@ -80,7 +80,7 @@ Overview
    :alt: Overview page — KPI panel (Total Sales, Total Quantity, Profit Margin %)
    :width: 900px
 
-   Overview — KPI panel with custom tooltips.
+   Overview — Toggle on **Trend**.
 
 ----
 
@@ -88,7 +88,7 @@ Overview
    :alt: Overview page — Trend vs Region toggle
    :width: 900px
 
-   Overview — view toggle between **Trend** (Sales YTD + Total Sales over time) and **Region** (Sales by Region).
+   Overview — Toggle on **Region**.
 
 ----
 
@@ -99,7 +99,7 @@ Sales Performance
    :alt: Sales Performance — T12M Sales, MoM Growth %, AOV KPIs
    :width: 900px
 
-   Sales Performance — KPIs with custom tooltips (T12M, MoM %, AOV).
+   Sales Performance — Toggle on **Topline**.
 
 ----
 
@@ -107,7 +107,7 @@ Sales Performance
    :alt: Sales Performance — Topline view
    :width: 900px
 
-   Sales Performance — **Topline**: Total Sales by Salesperson.
+   Sales Performance — Toggle on **Spread**.
 
 ----
 
@@ -115,7 +115,7 @@ Sales Performance
    :alt: Sales Performance — Spread and Driver views
    :width: 900px
 
-   Sales Performance — **Spread** heatmap (Years→Months × Region Groups→Regions) and **Driver** (Decomposition Tree).
+   Sales Performance — Toggle on **Driver**.
 
 ----
 
@@ -126,15 +126,14 @@ Product Insights
    :alt: Product Insights — Best-Seller, Median Sales, Active SKUs
    :width: 900px
 
-   Product Insights — KPIs with context-aware tooltips.
-
+   Product Insights — Toggle on **Profit Leaders**.
 ----
 
 .. figure:: Adventure%20Works%20Project/assets/product_insights_2.png
    :alt: Product Insights — Profit Leaders
    :width: 900px
 
-   Product Insights — **Profit Leaders**: Top 20 products by Profit.
+   Product Insights — Toggle on **Profit Scatter**.
 
 ----
 
@@ -142,7 +141,7 @@ Product Insights
    :alt: Product Insights — Profit Scatter and Rank Drift
    :width: 900px
 
-   Product Insights — **Profit Scatter** with Play Axis and **Rank Drift** ribbon chart.
+   Product Insights — Toggle on **Rank Drift**.
 
 ----
 
